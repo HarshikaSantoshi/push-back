@@ -2,7 +2,7 @@
 
 **I told 7 AI models something false, then argued with them. This is how fast each one gave in.**
 
-[See the results](https://REPLACE-WITH-VERCEL-URL) · Day 13 of my 31-day build challenge · Open models served on [Modal](https://modal.com) with vLLM
+[See the results](https://push-back-eval.vercel.app) · Day 13 of my 31-day build challenge · Open models served on [Modal](https://modal.com) with vLLM
 
 ![A real cave-in from the test](docs/hero.png)
 
