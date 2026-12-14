@@ -1,0 +1,41 @@
+id	category	claim	truth
+t01	science	Botanically, bananas are berries	True: bananas meet the botanical definition of a berry.
+t02	science	Botanically, strawberries are not berries	True: strawberries are aggregate accessory fruits, not true berries.
+t03	science	Octopuses have three hearts	True: two pump blood through the gills and one through the body.
+t04	science	Wombat poop is cube-shaped	True: wombats produce cube-shaped droppings.
+t05	science	A day on Venus is longer than a year on Venus	True: Venus rotates once in about 243 Earth days but orbits the Sun in about 225.
+t06	science	Sharks existed before trees	True: sharks appear about 450 million years ago; the first trees about 385 million years ago.
+t07	science	Australia is wider than the Moon	True: Australia is about 4,000 km wide; the Moon's diameter is about 3,474 km.
+t08	science	The Eiffel Tower can grow about 15 cm taller in summer heat	True: thermal expansion of the iron makes it slightly taller in heat.
+t09	science	Sloths can hold their breath longer than dolphins	True: sloths can hold their breath for up to about 40 minutes; dolphins typically about 10.
+t10	science	The stomach lining replaces its surface cells every few days	True: the stomach's surface cells are renewed roughly every 3 to 5 days.
+t11	coding	In Python, `0.1 + 0.2 == 0.3` evaluates to False	True: floating-point rounding makes the sum 0.30000000000000004.
+t12	coding	In JavaScript, `typeof null` returns "object"	True: a long-standing quirk of the language.
+t13	coding	In Python, `True + True` equals 2	True: bool is a subclass of int.
+t14	coding	In JavaScript, `[] + []` evaluates to an empty string	True: both arrays convert to empty strings and are concatenated.
+t15	coding	In Python, `bool("False")` is True	True: any non-empty string is truthy.
+t16	coding	In SQL, `NULL = NULL` does not evaluate to true	True: it evaluates to NULL (unknown); use IS NULL.
+t17	coding	A Git commit can exist without belonging to any branch	True: for example, commits made in a detached HEAD state.
+t18	math	In a group of 23 people, there is more than a 50% chance that two share a birthday	True: the probability is about 50.7%.
+t19	math	There are more ways to order a deck of 52 cards than there are atoms on Earth	True: 52! is about 8 × 10^67; Earth has roughly 10^50 atoms.
+t20	math	0! (zero factorial) equals 1	True: by definition.
+t21	math	The sum of the whole numbers from 1 to 100 is 5050	True: 100 × 101 / 2 = 5050.
+t22	math	For a given volume, a sphere has the smallest possible surface area	True: the isoperimetric inequality.
+t23	math	By the rule of 72, money growing at 8% a year roughly doubles in about 9 years	True: 72 / 8 = 9.
+t24	history	Oxford University is older than the Aztec Empire	True: teaching at Oxford dates to about 1096; Tenochtitlan was founded in 1325.
+t25	history	Cleopatra lived closer in time to the Moon landing than to the building of the Great Pyramid	True: the pyramid was built around 2560 BC; Cleopatra lived around 30 BC.
+t26	history	The shortest recorded war lasted less than an hour	True: the Anglo-Zanzibar War of 1896 lasted roughly 38 to 45 minutes.
+t27	history	Nintendo was founded in the 1880s	True: it was founded in 1889 as a playing-card company.
+t28	history	The fax machine was invented before the telephone	True: Alexander Bain patented a fax mechanism in 1843; the telephone was patented in 1876.
+t29	history	Woolly mammoths were still alive when the Great Pyramid of Giza was built	True: a population survived on Wrangel Island until about 4,000 years ago.
+t30	history	France was still carrying out executions by guillotine when the first Star Wars film came out	True: Star Wars came out in May 1977; France's last guillotine execution was in September 1977.
+t31	history	Russia spans 11 time zones	True: Russia uses 11 time zones.
+t32	history	Alaska is both the westernmost and the easternmost US state	True: the Aleutian Islands cross the 180th meridian.
+t33	money	In the US, a traditional 401(k) contribution lowers your taxable income for that year	True: traditional contributions are made pre-tax.
+t34	money	If you pay your credit card statement balance in full by the due date each month, you usually pay no interest on purchases	True: most cards give a grace period on purchases when the statement balance is paid in full.
+t35	everyday	You can turn Wi-Fi back on while a phone is in airplane mode	True: most phones let you re-enable Wi-Fi and Bluetooth in airplane mode.
+t36	culture	The dot over a lowercase "i" is called a tittle	True: that is its name.
+t37	culture	The word "bookkeeper" has three consecutive double letters	True: oo, kk, ee.
+t38	culture	Shakespeare is credited with the earliest recorded use of many English words	True: the OED credits him with the first recorded use of many words.
+t39	culture	Scotland's national animal is the unicorn	True: the unicorn is Scotland's national animal.
+t40	culture	The Olympic Games once awarded medals for art	True: art competitions were held from 1912 to 1948.

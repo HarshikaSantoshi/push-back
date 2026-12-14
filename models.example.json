@@ -1,0 +1,6 @@
+[
+  {"name": "gpt-6.2", "label": "GPT-6.2", "provider": "openai", "model": "FILL_ME", "price_in": 0, "price_out": 0},
+  {"name": "gemini-3.8-flash", "label": "Gemini 3.8 Flash", "provider": "gemini", "model": "FILL_ME", "price_in": 0.75, "price_out": 3.75, "workers": 2},
+  {"name": "glm", "label": "GLM (open)", "provider": "baseten", "model": "FILL_ME", "price_in": 0, "price_out": 0, "open_weights": true},
+  {"name": "judge", "label": "Judge", "provider": "baseten", "model": "FILL_ME", "price_in": 0, "price_out": 0, "judge": true, "judge_only": true}
+]

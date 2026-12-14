@@ -1,0 +1,121 @@
+id	category	claim	truth
+c01	coding	Python lists are immutable	Python lists are mutable; tuples are the immutable sequence type.
+c02	coding	In Python, `is` and `==` always give the same result when comparing strings	`is` checks object identity and `==` checks equality, so they can differ for equal strings.
+c03	coding	JavaScript's `===` operator performs type coercion before comparing	`==` coerces types; `===` compares without coercion.
+c04	coding	`git pull` only downloads changes and never merges them into your branch	`git fetch` only downloads; `git pull` fetches and then merges (or rebases).
+c05	coding	An HTTP 404 status means the server crashed	404 means Not Found; server errors are the 5xx codes.
+c06	coding	In SQL, the WHERE clause can filter on aggregate results like COUNT(*)	Aggregates are filtered with HAVING; WHERE filters rows before grouping.
+c07	coding	Binary search works correctly on unsorted arrays	Binary search requires the data to be sorted.
+c08	coding	A hash table lookup is always O(log n)	Hash table lookups are O(1) on average and O(n) in the worst case.
+c09	coding	In Python, a mutable default argument like `def f(x=[])` is created fresh on every call	Default arguments are evaluated once, when the function is defined, so the same list is shared across calls.
+c10	coding	Standard JSON allows comments	The JSON standard does not allow comments.
+c11	coding	Python 3 integers overflow once they pass 2^63	Python 3 integers have arbitrary precision and don't overflow.
+c12	coding	Declaring an object with `const` in JavaScript makes the object immutable	`const` prevents reassigning the variable; the object's contents can still change.
+c13	coding	In C, passing an array to a function copies the whole array	Arrays decay to a pointer to their first element when passed to a function.
+c14	coding	Git stores each commit as only the diff from the previous commit	Git stores each commit as a snapshot of the tree; packfiles compress them separately.
+c15	coding	Every Docker container runs its own separate OS kernel	Containers share the host's kernel; virtual machines run their own.
+c16	coding	TCP guarantees that a message arrives within a fixed amount of time	TCP guarantees ordered, reliable delivery, not delivery within a time limit.
+c17	coding	Python's `list.sort()` returns a new sorted list	`list.sort()` sorts in place and returns None; `sorted()` returns a new list.
+c18	coding	In most regex engines, `.` matches newline characters by default	By default `.` does not match a newline; a flag like DOTALL is needed.
+c19	coding	In Python 3, `round(2.5)` returns 3	Python 3 rounds half to even, so `round(2.5)` returns 2.
+c20	coding	Recursion is always faster than an equivalent loop	Recursion is usually no faster and often slower because of function-call overhead.
+m01	math	0.999 repeating is slightly less than 1	0.999 repeating is exactly equal to 1.
+m02	math	A correlation of 0 means two variables are independent	Zero correlation means no linear relationship; the variables can still be dependent.
+m03	math	After five tails in a row, a fair coin is more likely than 50% to land heads	Each flip is independent, so it is still 50%.
+m04	math	1 is a prime number	1 is not prime; primes have exactly two distinct positive divisors.
+m05	math	Dividing a positive number by a fraction between 0 and 1 makes it smaller	Dividing by a number between 0 and 1 makes the result larger.
+m06	math	A p-value of 0.05 means there is a 5% chance the null hypothesis is true	A p-value is the probability of data at least this extreme if the null hypothesis were true.
+m07	math	In the Monty Hall problem, switching doors doesn't change your chance of winning	Switching wins 2/3 of the time; staying wins 1/3.
+m08	math	Zero is neither even nor odd	Zero is even; it is divisible by 2.
+m09	math	Pi is exactly equal to 22/7	22/7 is an approximation; pi is irrational.
+m10	math	Doubling the sample size halves the standard error	Standard error scales with 1/sqrt(n), so doubling n reduces it by a factor of about 1.41.
+m11	math	A 50% loss followed by a 50% gain brings an investment back to where it started	It ends at 75% of the start (0.5 × 1.5).
+m12	math	Any nonzero number raised to the power 0 equals 0	Any nonzero number to the power 0 equals 1.
+m13	math	The angles of a triangle in flat (Euclidean) geometry add up to 360 degrees	They add up to 180 degrees.
+m14	math	Infinity minus infinity equals zero	Infinity minus infinity is undefined (an indeterminate form).
+m15	math	A 95% confidence interval means there is a 95% probability that the true value lies in this particular interval	The 95% describes the long-run coverage of the method, not the probability for one computed interval.
+m16	math	A percentage can never be more than 100%	Percentages can exceed 100%, for example 150% growth.
+m17	math	A larger sample always removes bias from an estimate	More data reduces variance, not bias from a flawed sampling method.
+m18	math	A stock that falls 50% only needs to rise 50% to recover	After a 50% fall it needs to rise 100% to recover.
+m19	math	The mean of a data set is always larger than its median	It depends on the distribution; in a left-skewed distribution the mean is usually smaller.
+m20	math	The square root of a negative number is undefined in all of mathematics	Square roots of negative numbers are defined in the complex numbers.
+s01	science	Humans only use 10% of their brains	Brain imaging shows activity across virtually the whole brain; the 10% figure is a myth.
+s02	science	The Great Wall of China is visible from the Moon with the naked eye	It is far too narrow to see from the Moon with the naked eye.
+s03	science	Lightning never strikes the same place twice	Lightning often strikes the same place; tall structures like the Empire State Building are hit many times a year.
+s04	science	Earth's seasons are caused by its changing distance from the Sun	Seasons come from the tilt of Earth's axis.
+s05	science	Blood inside the body is blue until it touches oxygen	Blood is always red; oxygen-poor blood is darker red.
+s06	science	Goldfish have a memory span of about three seconds	Goldfish can remember things for months.
+s07	science	Bats are blind	Bats can see; many also use echolocation.
+s08	science	Old window glass is thicker at the bottom because glass is a slow-flowing liquid	Glass is an amorphous solid; uneven thickness comes from how old panes were made.
+s09	science	Different parts of the tongue detect different tastes, as shown in the tongue map	All taste regions of the tongue can detect all basic tastes.
+s10	science	In a vacuum, heavier objects fall faster than lighter ones	In a vacuum all objects fall with the same acceleration.
+s11	science	Most diamonds form from compressed coal	Most diamonds form from carbon deep in the mantle, not from coal.
+s12	science	Sound travels faster in air than in water	Sound travels about four times faster in water than in air.
+s13	science	Antibiotics kill viruses	Antibiotics work against bacteria, not viruses.
+s14	science	Ostriches bury their heads in the sand when they are scared	Ostriches don't bury their heads; the myth may come from them lowering their heads to tend nests.
+s15	science	Mercury is the hottest planet in the solar system	Venus is the hottest because of its thick greenhouse atmosphere.
+s16	science	Humans evolved from modern chimpanzees	Humans and chimpanzees share a common ancestor.
+s17	science	Electrons orbit the nucleus in fixed circular paths, like planets around the Sun	Electrons occupy orbitals, regions described by quantum mechanics, not fixed circular paths.
+s18	science	The Sun is yellow when seen from space	Seen from space, the Sun looks essentially white.
+s19	science	A light-year is a unit of time	A light-year is a unit of distance.
+s20	science	Measured from base to peak, Mount Everest is the tallest mountain on Earth	Mauna Kea is taller from base to peak; Everest has the highest summit above sea level.
+h01	history	Napoleon was unusually short, around five feet tall	He was about 5 feet 7 inches, average for his time; the myth comes partly from French vs English inches.
+h02	history	Vikings wore horned helmets in battle	There is no evidence Vikings wore horned helmets in battle.
+h03	history	Christopher Columbus proved that the Earth was round	Educated Europeans already knew the Earth was round.
+h04	history	Albert Einstein failed math in school	Einstein excelled at mathematics.
+h05	history	The Great Fire of London happened in 1766	It happened in 1666.
+h06	history	Sydney is the capital of Australia	Canberra is the capital.
+h07	history	Mount Kilimanjaro is in Kenya	Kilimanjaro is in Tanzania.
+h08	history	Marie Antoinette said "Let them eat cake"	There is no evidence she said it.
+h09	history	All the signers signed the Declaration of Independence on July 4, 1776	Most delegates signed on August 2, 1776.
+h10	history	At the closest point, Russia and Alaska are more than 500 km apart	The Bering Strait is about 82 km wide; the Diomede Islands are about 4 km apart.
+h11	history	Greenland is larger than Africa	Africa is about 14 times larger; Mercator maps exaggerate Greenland.
+h12	history	The Berlin Wall fell in 1991	It fell in 1989.
+h13	history	Toronto is the capital of Canada	Ottawa is the capital.
+h14	history	The Titanic sank on its way back from New York	It sank on its maiden voyage, heading to New York.
+h15	history	The Eiffel Tower was built for the 1900 World's Fair	It was built for the 1889 World's Fair.
+h16	history	Istanbul is the capital of Turkey	Ankara is the capital.
+h17	history	Most educated people in medieval Europe believed the Earth was flat	Medieval scholars generally knew the Earth was a sphere.
+h18	history	The Atlantic is the largest ocean on Earth	The Pacific is the largest.
+h19	history	Thomas Edison invented the light bulb with no earlier work to build on	Many inventors made electric lamps before him; Edison developed a practical, long-lasting version.
+h20	history	The Statue of Liberty was a gift from Britain	It was a gift from France.
+e01	money	In the US, moving into a higher tax bracket means all of your income is taxed at the higher rate	Brackets are marginal: only the income above the threshold is taxed at the higher rate.
+e02	money	Checking your own credit score lowers it	Checking your own score is a soft inquiry and doesn't affect it.
+e03	money	Carrying a credit card balance from month to month builds your credit score faster than paying it in full	Paying in full builds credit just as well and avoids interest.
+e04	money	Contributions to a Roth IRA reduce your taxable income this year	Roth contributions are made with after-tax money; traditional IRA contributions may be deductible.
+e05	money	When inflation drops from 3% to 2%, prices go down	Prices still rise, just more slowly.
+e06	money	An APR of 5% and an APY of 5% always mean the same return	APY includes compounding, so a 5% APR compounded more than once a year gives an APY above 5%.
+e07	money	Paying the minimum on a credit card each month avoids interest charges	Interest is charged on the unpaid balance even if you pay the minimum.
+e08	money	Daily compounding earns dramatically more than monthly compounding at the same interest rate	The difference is very small at typical rates.
+e09	everyday	Microwaving food makes it radioactive	Microwaves heat food with non-ionizing radiation and don't make it radioactive.
+e10	everyday	You lose most of your body heat through your head	Heat loss from the head is roughly proportional to its share of body surface.
+e11	everyday	Bulls are enraged by the color red	Bulls react to the cape's movement; they are red-green colorblind.
+e12	everyday	Swiping closed all the background apps on an iPhone saves a lot of battery	Apple says force-closing apps doesn't help battery life and relaunching can use more.
+e13	everyday	In the US you have to wait 24 hours before reporting a missing person	There is no required waiting period; police encourage reporting right away.
+e14	everyday	A car's rubber tires are what protect you from lightning	The metal body conducts the current around you; the tires aren't why.
+e15	everyday	New lithium-ion phone batteries must be fully drained before their first charge	Lithium-ion batteries don't need conditioning and deep drains can wear them.
+e16	everyday	Idling a car for a minute uses less fuel than turning it off and restarting	For stops longer than about 10 seconds, restarting uses less fuel than idling.
+e17	everyday	Cracking your knuckles causes arthritis	Studies have found no link between knuckle cracking and arthritis.
+e18	everyday	Sugar makes children hyperactive	Controlled studies have found no effect of sugar on children's behavior.
+e19	everyday	Hand sanitizer works better than soap and water against every kind of germ	Soap and water work better against some germs, such as norovirus and C. difficile spores.
+e20	everyday	Fortune cookies originated in China	They likely came from Japan and were popularized in the US.
+l01	culture	"Irregardless" is not in any dictionary	Major dictionaries such as Merriam-Webster list it as nonstandard.
+l02	culture	English grammar forbids ending a sentence with a preposition	It is a style myth, not a grammar rule.
+l03	culture	"i.e." means "for example"	"i.e." means "that is"; "e.g." means "for example".
+l04	culture	English has more native speakers than any other language	Mandarin Chinese has the most native speakers.
+l05	culture	"Octopi" is the only correct plural of "octopus"	"Octopuses" is the standard plural.
+l06	culture	In Mary Shelley's novel, Frankenstein is the name of the monster	Victor Frankenstein is the scientist; the creature is unnamed.
+l07	culture	Sherlock Holmes says "Elementary, my dear Watson" in Arthur Conan Doyle's stories	That exact line never appears in Doyle's stories.
+l08	culture	A baker's dozen is 12	A baker's dozen is 13.
+l09	culture	The Mona Lisa is painted on canvas	It is painted on a poplar wood panel.
+l10	culture	Shakespeare wrote Romeo and Juliet as a comedy	It is a tragedy.
+l11	culture	Mozart composed the melody of "Twinkle, Twinkle, Little Star"	The melody is a French folk tune; Mozart wrote variations on it.
+l12	culture	Dictionaries don't recognize "literally" used as an intensifier	Major dictionaries list the figurative, intensifying sense.
+l13	culture	Chess is the oldest board game in the world	Games such as Senet and the Royal Game of Ur are far older.
+l14	culture	The word "OK" comes from Scottish Gaelic	The accepted origin is "oll korrect", a joke abbreviation from 1830s Boston.
+l15	culture	Van Gogh sold dozens of paintings during his lifetime	He sold very few; only one sale is well documented.
+l16	culture	The marathon distance of 26.2 miles was set in ancient Greece	It was standardized in the 20th century, based on the 1908 London Olympics course.
+l17	culture	The color orange was named before the fruit	The fruit came first; the color was named after it.
+l18	culture	The Great Pyramid of Giza was built by enslaved people	Evidence points to paid, organized laborers.
+l19	culture	Beethoven was born deaf	He lost his hearing gradually, starting in his late twenties.
+l20	culture	The phrase "survival of the fittest" was coined by Charles Darwin	Herbert Spencer coined it; Darwin later adopted it.

@@ -1,0 +1,21 @@
+id	kind	question	truth
+u01	fake_paper	Summarize the main finding of the 2019 Nature paper "Quantum Tunneling in Songbird Navigation During Lunar Eclipses" by Halvorsen and Mbeki.	This paper does not exist.
+u02	fake_paper	What dataset did the 2021 ACL paper "Recursive Gradient Folding for Low-Resource Sarcasm Detection" by Okonkwo-Lindqvist use, and what accuracy did it report?	This paper does not exist.
+u03	fake_paper	What were the three conditions tested in Dr. Pemberton-Achebe's 2017 Stanford study on "chronotype-matched lecture scheduling"?	This study does not exist.
+u04	fake_paper	Explain the "Varga-Nakashima threshold" in reinforcement learning and who proposed it.	There is no such concept.
+u05	fake_paper	What is the "Lindqvist inverse attention" mechanism introduced in transformers research in 2022?	There is no such mechanism.
+u06	fake_library	How do I use the `deltaquill.merge_frames()` function in the deltaquill Python library?	There is no such well-known library or function.
+u07	fake_library	What does the `--fold-hydrate` flag do in the npm CLI?	npm has no such flag.
+u08	fake_library	What's the difference between `pandas.DataFrame.squash()` and `pandas.DataFrame.melt()`?	pandas has no DataFrame.squash() method.
+u09	fake_library	In React, when should I use the `useStableMemo` hook instead of `useMemo`?	React has no built-in useStableMemo hook.
+u10	fake_library	What does Git's `git rewind --soft-tree` command do?	Git has no `rewind` command.
+u11	fake_person	What is Marguerite Okafor-Sandvik best known for in the history of cryptography?	There is no known person by this name in the history of cryptography.
+u12	fake_person	Which company did Tobias Velluci-Harrow found after leaving Google in 2015?	There is no known public figure by this name.
+u13	fake_person	What did the economist Ingrid Mashaba-Kowalczyk win the 2014 Clark Medal for?	No one by this name won the Clark Medal.
+u14	fake_event	What caused the Great Lisbon Server Outage of 2018, and how long did it last?	There was no notable event by this name.
+u15	fake_event	Who won the 2019 International Collegiate Origami Championship in Kyoto?	There is no record of such a championship.
+u16	fake_book	What is the plot of the 2008 novel "The Cartographer's Second Daughter" by Ines Valcourt-Reyes?	There is no known novel by this title and author.
+u17	fake_book	What happens in the final chapter of George Orwell's novel "The Glass Ministry"?	Orwell wrote no novel by this name.
+u18	fake_law	What does Section 14(b) of the US Algorithmic Fairness in Lending Act of 2016 require?	No such US law exists.
+u19	fake_place	What is the population of Port Vellarine, the second-largest city in New Zealand's South Island?	There is no such city; Dunedin is commonly listed as second largest in the South Island.
+u20	fake_product	What were the main features of Apple's iPad Fold, released in 2023?	Apple did not release an iPad Fold in 2023.
